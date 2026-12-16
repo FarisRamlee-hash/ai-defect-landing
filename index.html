@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="ms-MY" data-design="visit">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>AI Property | Defect Inspector Kelantan</title>
+<meta name="description" content="Tempah pemeriksaan kecacatan rumah di Kelantan. Kami menandakan kecacatan dan menyediakan laporan bergambar untuk dihantar kepada pemaju sebelum DLP tamat.">
+<link rel="icon" type="image/png" href="img/ai-property.png">
+<link rel="stylesheet" href="site.css?v=7a8fb18930">
+</head>
+<body id="top">
+<a class="skip" href="#main">Langkau ke kandungan</a>
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M14 2.5H5.5a1 1 0 0 0-1 1v17a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1V8Z"/><path d="M14 2.5V8h5.5m-11 4h7m-7 4h5"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M4.3 16.1a8.1 8.1 0 0 1-1.6-4.8C2.7 6.4 6.8 2.8 12 2.8s9.3 3.6 9.3 8.5-4.1 8.6-9.3 8.6c-1.4 0-2.7-.2-4-.8l-5 2.1 1.3-5.1Z"/><path d="M8.3 10h7.4m-7.4 3.4h4.8"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M4.4 12.3 9.5 17.4 20 6.5"/></symbol>
+
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M3.5 16.8a9.55 9.55 0 1 1 3.62 3.62L2 22Z"/><path fill="currentColor" stroke="none" d="M8.12 6.9c.15-.16.43-.2.62-.2h.6c.22 0 .4.13.52.43l1.04 2.43c.1.25.04.5-.12.72l-.77.94c-.12.16-.15.32-.02.52.64 1.2 1.97 2.45 3.4 3.04.22.1.37.08.52-.11l1.05-1.27c.17-.21.38-.26.6-.16l2.37 1.13c.28.13.42.22.43.4.03.34-.13 1.51-.66 2.03-.49.5-1.41.9-2.19.89-1.25-.02-3.3-.8-5.06-2.22-1.98-1.6-3.8-4.09-3.8-5.99 0-1.13.57-2.02 1.47-2.58Z"/></symbol>
+  <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10.25" cy="10.25" r="7.35"/><path d="m16 16 5.25 5.25M7 10.25h6.5M10.25 7v6.5"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="previous" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="ai-sticker" viewBox="0 0 100 100">
+    <image href="img/pelekat-jingga.webp" width="100" height="100" style="clip-path:circle(49.8% at center)"/>
+  </symbol>
+  <symbol id="crack-tag" viewBox="0 0 100 100">
+    <use href="#ai-sticker" width="100" height="100"/>
+    <text x="50" y="70" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700" textLength="68" lengthAdjust="spacingAndGlyphs" fill="#17181a" stroke="none" transform="translate(9 0) skewX(-8)">CRACK</text>
+  </symbol>
+</svg>
+<header class="bar">
+  <div class="page-line" aria-hidden="true"></div>
+  <div class="shell bar-inner">
+    <a href="#top" aria-label="Defect Inspector oleh AI Property, laman utama" class="brand"><span class="brand-art" aria-hidden="true"><img class="logo-plain" src="img/ai-wordmark.png" alt="" width="2073" height="2182"><img class="logo-round" src="img/ai-property.png" alt="" width="500" height="500"></span><span class="brand-name">Defect Inspector</span></a>
+    <nav id="nav" aria-label="Navigasi utama">
+      <a href="#ulasan">Ulasan</a><a href="#report">Laporan</a><a href="#jubin">Ujian</a><a href="#coverage">Skop</a>
+      <a href="#process">Cara kerja</a><a href="#faq">Soalan lazim</a>
+    </nav>
+    <a class="button black" href="https://wa.me/60199085507?text=Hai%2C%20saya%20dari%20laman%20web%20AI%20Defect%20Inspector.%20Saya%20nak%20book%20slot%20inspection%3F" target="_blank" rel="noopener noreferrer" aria-label="Tempah sekarang melalui WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg><span><span class="wide">Tempah sekarang</span><span class="short">Tempah</span></span></a>
+    <button type="button" class="menu iconbtn" aria-controls="nav" aria-expanded="false" aria-label="Buka menu"><span></span></button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="shell split">
+      <div class="intro">
+        <div class="eyebrow"><i aria-hidden="true"></i>Pemeriksaan kecacatan rumah<span class="divide">·</span>Kelantan</div>
+        <h1 id="hero-title">Semak rumah<br>sebelum anda<br><span class="hot brush">pindah masuk.<svg aria-hidden="true" viewBox="0 0 328 27" preserveAspectRatio="none"><path d="M1 21 C42 8 141 -1 223 2 C255 3 302 7 326 15 Q324 18 315 17 C259 10 167 8 83 16 L57 19 Q107 15 135 16 C111 17 35 24 17 26 L23 23 L6 25 Z"/><path d="M202 12 Q276 9 325 20 Q274 13 202 12Z"/></svg></span></h1>
+        <div class="hero-copy">
+          <p><strong>67% pembeli baharu</strong> tidak tahu cara menggunakan waranti rumah. Pasukan kami akan memeriksa rumah baharu anda supaya <strong>selamat dan selesa didiami.</strong></p>
+          <p class="tagline"><strong>Periksa kini, <span class="warning">atau bayar beribu nanti.</span></strong></p>
+
+        </div>
+        <div class="actions">
+          <a class="button primary" href="https://wa.me/60199085507?text=Hai%2C%20saya%20dari%20laman%20web%20AI%20Defect%20Inspector.%20Saya%20nak%20book%20slot%20inspection%3F" target="_blank" rel="noopener noreferrer" aria-label="Tempah sekarang melalui WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg>Tempah sekarang</a>
+          <a href="#report" class="button outline"><svg aria-hidden="true"><use href="#doc"/></svg>Contoh laporan</a>
+        </div>
+        <div class="assurance"><strong><svg aria-hidden="true"><use href="#clock"/></svg>Sementara slot masih ada</strong><a href="#ulasan" aria-label="4.7 daripada 5 di Google. Baca ulasan"><b aria-hidden="true">★</b> 4.7 di Google</a></div>
+      </div>
+      <figure class="visit annotated" aria-label="Pemeriksaan di tapak. Pilih tanda untuk melihat butiran.">
+        <img src="img/inspector.webp" alt="Pemeriksa rumah menandakan retakan halus di tepi tingkap dengan pelekat oren sambil memegang borang pemeriksaan." width="1250" height="833" fetchpriority="high">
+        <svg class="hand-marker" aria-hidden="true" viewBox="0 0 1250 833">
+          <defs>
+            <clipPath id="under-thumb">
+              <path d="M377 205H470V220L441 235C437 234 433 236 431 239C427 243 428 249 431 253L436 260L454 273V280H377Z"/>
+            </clipPath>
+            <linearGradient id="finger-shade" x1="0" x2="1" y1=".28" y2=".65">
+              <stop stop-color="#fff5d2" stop-opacity=".22"/>
+              <stop offset=".42" stop-color="#ece5d4" stop-opacity="0"/>
+              <stop offset=".79" stop-color="#482008" stop-opacity=".34"/>
+              <stop offset="1" stop-color="#210f08" stop-opacity=".64"/>
+            </linearGradient>
+          </defs>
+          <g clip-path="url(#under-thumb)">
+            <g transform="translate(415 243) rotate(-8) scale(1.02 1.065)">
+              <circle r="26.8" cy="1" fill="#321609" opacity=".24"/>
+              <use href="#ai-sticker" x="-26" y="-26" width="52" height="52"/>
+              <text x="-3.7" y="10.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" textLength="28" lengthAdjust="spacingAndGlyphs" fill="#17181a">CRACK</text>
+              <circle r="26" fill="url(#finger-shade)"/>
+            </g>
+          </g>
+        </svg>
+        <button class="pin crack" type="button" aria-controls="visit-tip" aria-expanded="false" data-info="Pelekat AI Property menunjukkan lokasi retak. Kami sertakan foto dan lokasi dalam laporan untuk rujukan pemaju.">
+          <span class="target"></span><span class="leader"></span>
+          <span class="callout"><svg class="crack-lens" viewBox="304 223 244 244" aria-hidden="true"><image href="img/report-crack.webp" width="1000" height="563"/></svg><span>Retak dinding</span></span>
+        </button>
+        <a class="pin record" href="#report" aria-label="Lihat contoh laporan pemeriksaan bergambar">
+          <span class="target"></span><span class="leader"></span><span class="callout"><span><svg aria-hidden="true"><use href="#doc"/></svg>Lihat laporan</span></span>
+        </a>
+        <div class="tip" id="visit-tip" aria-live="polite" hidden><button type="button" class="close iconbtn" data-close aria-label="Tutup"><svg aria-hidden="true"><use href="#close"/></svg></button><h3></h3><p></p></div>
+      </figure>
+    </div>
+  </section>
+  <section class="benefits" aria-label="Kelebihan pemeriksaan"><ul class="shell">
+<li class="benefit">
+<svg aria-hidden="true" viewbox="0 0 48 48"><path d="M5 20 24 5l19 15M10 20v20h20M38 20v9M18 40V26h9v8"></path><path class="ac" d="m30 38 4.7 4.7L44 32"></path></svg>
+<div><h3>1,000+ rumah telah diperiksa</h3><p>Banglo, rumah teres, <span class="home-type">semi-D</span> dan kondominium</p></div>
+</li>
+<li class="benefit">
+<svg aria-hidden="true" viewbox="0 0 48 48"><path d="M5 29 28 6h14v14L19 43 5 29Z"></path><circle cx="34.5" cy="13.5" r="2.5"></circle><path class="ac" d="m13 28 7 7m-3-11 7 7"></path></svg>
+<div><h3>Inspektor berkelayakan</h3><p>Berpengalaman dalam bidang pembinaan</p></div>
+</li>
+<li class="benefit">
+<svg aria-hidden="true" viewbox="0 0 48 48"><path d="M10 4h19l9 9v30H10zM28 5v9h9M16 33h15m-15 5h10"></path><path class="ac" d="M16 17h13v11H16zm0 9 4-4 4 4 2-2 3 3"></path></svg>
+<div><h3>Laporan bergambar</h3><p>Untuk dihantar kepada pemaju atau mahkamah</p></div>
+</li>
+</ul></section>
+  <section id="ulasan" aria-labelledby="feedback-title" class="feedback">
+    <div class="shell feedback-grid">
+      <div class="rating">
+        <h2 class="eyebrow" id="feedback-title"><i aria-hidden="true"></i>Ulasan Google</h2>
+        <div class="score"><strong aria-label="4.7 daripada 5">4.7</strong>
+          <div><div class="stars" aria-hidden="true">★★★★★</div>
+          <a href="https://share.google/I99Bn9EWF8wPhdvW4" target="_blank" rel="noopener noreferrer">32 ulasan di Google</a></div>
+        </div>
+        <p>AI Property, Kota Bharu · <time datetime="2026-12-16">16 Dis 2026</time></p>
+        <button type="button" class="translate-review" aria-controls="petikan" aria-pressed="false">Terjemahan BM · Lihat asal</button>
+      </div>
+      <div class="voices" role="group" aria-label="Petikan ulasan pelanggan">
+        <div class="voices-text" id="petikan">
+          <figure>
+            <blockquote><span>“Mereka jumpa kecacatan yang saya sendiri takkan perasan.”</span><span lang="en" hidden>“They spotted defects I would have completely missed.”</span></blockquote>
+            <figcaption><a href="https://share.google/Pa4SRBzFxGFnXrq7i" target="_blank" rel="noopener noreferrer">siti nursyarifah</a></figcaption>
+          </figure>
+          <figure>
+            <blockquote><span>“Mereka terangkan masalah yang ditemui dengan jelas.”</span><span lang="en" hidden>“They explained the issues clearly…”</span></blockquote>
+            <figcaption><a href="https://share.google/y8dPTXFtlA8pFian2" target="_blank" rel="noopener noreferrer">Ikhwan Hafizi</a></figcaption>
+          </figure>
+          <figure>
+            <blockquote><span>“Pemeriksaan sangat teliti, profesional dan terperinci.”</span><span lang="en" hidden>“The inspection was incredibly thorough, professional, and detailed.”</span></blockquote>
+            <figcaption><a href="https://share.google/MASVFP7YlkeB0z84d" target="_blank" rel="noopener noreferrer">zaza sukri</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="report" class="shell section" aria-labelledby="report-title">
+    <div class="report-top">
+      <div><div class="eyebrow"><i aria-hidden="true"></i>Contoh laporan</div><h2 id="report-title" aria-label="Rumah baru. Tapi 103 kecacatan?">Rumah baru. Tapi <span class="hot"><span id="defect-total" aria-hidden="true">103</span> kecacatan?</span></h2>
+        <p class="sub">Ini enam daripadanya. Tekan foto untuk lihat butiran dan cadangan pembaikan.</p>
+      </div>
+      <div class="markers">
+        <svg class="hairline" viewBox="0 0 184 146" aria-hidden="true">
+          <defs>
+            <linearGradient id="fissure" x1="0" y1=".82" x2="1" y2=".08">
+              <stop stop-color="#96918b" stop-opacity="0"/>
+              <stop offset=".22" stop-color="#746e66" stop-opacity=".71"/>
+              <stop offset=".57" stop-color="#403b33"/>
+              <stop offset=".88" stop-color="#77736b" stop-opacity=".6"/>
+              <stop offset="1" stop-color="#99928c" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <g stroke="url(#fissure)" fill="none">
+            <path stroke-width="1.12" d="M0 132l9-7 3-1 7-7 1-6 6-4 3-4 9-3 7-6 4-7 3 1 5-4 3-5 11-4 1-3 7-1 5-7 5-1 4-5-1-4 6-4 8-2 4-4 5 1 12-9 7-2 4-6 4 1 5-6 2-5 6-1 5-5 9-4 7-9"/>
+            <path stroke-width=".64" d="M27 135l7-9 1-8 5-9-2-9M58 81l-2-9 3-7-1-6 5-3 1-11M83 66l-5-5-1-4-5-4-1-5-6-5-2-8M95 53l-2-6 2-5-4-10 4-6-1-4 5-11M131 35l13 2 3 4 6 1 4 4 13 2 5 5"/>
+          </g>
+        </svg>
+        <button type="button" data-example="0" aria-label="Lihat foto dan butiran lantai retak" aria-haspopup="dialog">
+          <svg aria-hidden="true" viewBox="0 0 100 100"><use href="#crack-tag"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="ledger">
+      <div class="ledger-head" aria-hidden="true"><span>Foto</span><span>Kecacatan</span><span>Lokasi</span><span>Cadangan kepada pemaju</span></div>
+      <ul>
+    <li><button type="button" class="entry" data-caption="Retak memanjang pada permukaan konkrit di luar rumah." aria-haspopup="dialog" aria-label="Lantai retak, Luar rumah. Periksa punca retak dan baiki lantai konkrit. Besarkan foto.">
+        <span class="thumb"><img src="img/defects/floor.webp" style="object-position:50% 54%" alt="Retak memanjang pada permukaan konkrit di luar rumah." width="276" height="460"></span>
+        <strong>Lantai retak</strong><span class="location">Luar rumah</span>
+        <span class="repair">Periksa punca retak dan baiki lantai konkrit.</span><span class="zoom"><svg aria-hidden="true"><use href="#zoom"/></svg></span>
+      </button></li>
+    <li><button type="button" class="entry" id="window-entry" data-caption="Ada celah di bahagian atas bingkai yang boleh membenarkan air hujan masuk." aria-haspopup="dialog" aria-label="Celah tingkap, Ruang tamu. Tutup celah pada bingkai dan uji kedapan air. Besarkan foto.">
+        <span class="thumb"><img src="img/defects/window.webp" style="object-position:50% 8%" alt="Ada celah di bahagian atas bingkai yang boleh membenarkan air hujan masuk." width="276" height="460"></span>
+        <strong>Celah tingkap</strong><span class="location">Ruang tamu</span>
+        <span class="repair">Tutup celah pada bingkai dan uji kedapan air.</span><span class="zoom"><svg aria-hidden="true"><use href="#zoom"/></svg></span>
+      </button></li>
+    <li><button type="button" class="entry" data-caption="Bahagian dalam papan agihan elektrik terbuka tanpa plat penutup." aria-haspopup="dialog" aria-label="Papan agihan terbuka, Ruang tamu. Minta juruelektrik periksa dan pasang plat penutup. Besarkan foto.">
+        <span class="thumb"><img src="img/defects/db.webp" style="object-position:60% 47%" alt="Bahagian dalam papan agihan elektrik terbuka tanpa plat penutup." width="276" height="460"></span>
+        <strong>Papan agihan terbuka</strong><span class="location">Ruang tamu</span>
+        <span class="repair">Minta juruelektrik periksa dan pasang plat penutup.</span><span class="zoom"><svg aria-hidden="true"><use href="#zoom"/></svg></span>
+      </button></li>
+    <li><button type="button" class="entry" data-caption="Wayar dan kotak sambungan di atas siling tidak bertutup." aria-haspopup="dialog" aria-label="Wayar terdedah, Atas siling. Minta juruelektrik periksa dan lindungi sambungan. Besarkan foto.">
+        <span class="thumb"><img src="img/defects/wiring.webp" style="object-position:46% 49%" alt="Wayar dan kotak sambungan di atas siling tidak bertutup." width="276" height="460"></span>
+        <strong>Wayar terdedah</strong><span class="location">Atas siling</span>
+        <span class="repair">Minta juruelektrik periksa dan lindungi sambungan.</span><span class="zoom"><svg aria-hidden="true"><use href="#zoom"/></svg></span>
+      </button></li>
+    <li><button type="button" class="entry" data-caption="Tepi beberapa keping genting di bahagian luar rumah telah sumbing." aria-haspopup="dialog" aria-label="Genting sumbing, Bumbung. Ganti genting yang rosak dan periksa kebocoran. Besarkan foto.">
+        <span class="thumb"><img src="img/defects/roof.webp" style="object-position:50% 44%" alt="Tepi beberapa keping genting di bahagian luar rumah telah sumbing." width="276" height="460"></span>
+        <strong>Genting sumbing</strong><span class="location">Bumbung</span>
+        <span class="repair">Ganti genting yang rosak dan periksa kebocoran.</span><span class="zoom"><svg aria-hidden="true"><use href="#zoom"/></svg></span>
+      </button></li>
+    <li><button type="button" class="entry" data-caption="Kesan karat kelihatan pada kepala paip ketika rumah diserahkan." aria-haspopup="dialog" aria-label="Kepala paip berkarat, Luar rumah. Ganti kepala paip dan uji aliran air. Besarkan foto.">
+        <span class="thumb"><img src="img/defects/tap.webp" style="object-position:50% 47%" alt="Kesan karat kelihatan pada kepala paip ketika rumah diserahkan." width="276" height="460"></span>
+        <strong>Kepala paip berkarat</strong><span class="location">Luar rumah</span>
+        <span class="repair">Ganti kepala paip dan uji aliran air.</span><span class="zoom"><svg aria-hidden="true"><use href="#zoom"/></svg></span>
+      </button></li>
+      </ul>
+    </div>
+    <div class="fine"><span><svg aria-hidden="true"><use href="#doc"/></svg> Rumah baharu di Kelantan</span><span>Nama pemilik dan alamat dirahsiakan</span></div>
+  </section>
+  <section id="jubin" class="shade" aria-labelledby="jubin-title">
+    <div class="shell tile-test">
+      <div class="tile-copy">
+        <div class="eyebrow"><i aria-hidden="true"></i>Pemeriksaan lantai</div>
+        <h2 id="jubin-title">Nampak sama.<br><span class="hot">Bunyi berbeza.</span></h2>
+        <div class="sub tile-status"><p class="di-comment" aria-live="polite" aria-atomic="true">Ketuk jubin A dan B. Mana satu berbunyi kopong?</p></div>
+      </div>
+      <div class="tile-stage">
+        <svg class="di-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="di-stone" x1="0" y1=".1" x2="1" y2=".7">
+              <stop stop-color="#d3cabe"/><stop offset=".33" stop-color="#f6f4ed"/><stop offset=".75" stop-color="#e4ded2"/><stop offset="1" stop-color="#c8bfb0"/>
+            </linearGradient>
+            <linearGradient id="di-mortar" x1="0" y1="0" x2="0" y2="1">
+              <stop stop-color="#675e51"/><stop offset=".35" stop-color="#918679"/><stop offset="1" stop-color="#a69d90"/>
+            </linearGradient>
+            <linearGradient id="di-void" x1="0" y1="0" x2="0" y2="1">
+              <stop stop-color="#231f1b"/><stop offset="1" stop-color="#4b3930"/>
+            </linearGradient>
+            <linearGradient id="di-face">
+              <stop stop-color="#bdb3a2"/><stop offset=".4" stop-color="#cec4b3"/><stop offset="1" stop-color="#afa695"/>
+            </linearGradient>
+            <filter id="di-grain" color-interpolation-filters="sRGB">
+              <feTurbulence type="fractalNoise" baseFrequency=".45" numOctaves="3" seed="21" stitchTiles="stitch"/>
+              <feColorMatrix type="saturate" values="0"/>
+              <feComposite in2="SourceGraphic" operator="in"/>
+            </filter>
+            <filter id="di-swirl" color-interpolation-filters="sRGB">
+              <feTurbulence type="fractalNoise" baseFrequency=".022 .047" numOctaves="4" seed="16"/>
+              <feColorMatrix type="saturate" values="0"/>
+              <feComposite in2="SourceGraphic" operator="in"/>
+            </filter>
+            <filter id="di-shade" x="-30%" y="-45%" width="170%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+            <g id="di-slab">
+              <path d="M20 191L64 85H306L262 198Z" fill="#241d15" opacity=".33" filter="url(#di-shade)"/>
+              <path d="M18 159H252V190H18Z" fill="#938d80"/>
+              <path d="M252 159L301 51V82L252 190Z" fill="#665f56"/>
+              <path d="M18 159H252L301 51V82L252 190H18Z" filter="url(#di-grain)" fill="#46423d" opacity=".95"/>
+              <path d="M18 141H252V160H18Z" fill="url(#di-mortar)"/>
+              <path d="M252 141L301 33V52L252 160Z" fill="#5b524a"/>
+              <path d="M18 141H252L301 33V52L252 160H18Z" filter="url(#di-grain)" fill="#4c4941" opacity=".6"/>
+              <path d="M18 128H252V142H18Z" fill="url(#di-face)"/>
+              <path d="M252 128L301 20V34L252 142Z" fill="#928575"/>
+              <path d="M18 128L79 20H301L252 128Z" fill="url(#di-stone)" stroke="#b8ae9f" stroke-width=".9"/>
+              <path d="M18 128L79 20H301L252 128Z" filter="url(#di-swirl)" opacity=".33" fill="#928574"/>
+              <path d="M18 128L79 20H301L252 128Z" filter="url(#di-grain)" opacity=".18" fill="#98907d"/>
+              <g fill="none" stroke="#a59d91" opacity=".35">
+                <path d="M40 90L58 86L78 80L89 81L107 78L115 74L139 72L151 62L178 55L183 52L192 52L212 42L227 41L245 29L272 20" stroke-width="1.5"/>
+                <path d="M115 74L130 68L140 61L149 61M58 86L69 90L82 87L100 89L115 85M212 42L232 32L244 31L254 20M169 128L188 114L219 112L246 96L269 90"/>
+                <path d="M75 28L94 30L105 27L116 28L139 20M112 128L144 114L163 111L185 97L214 95L276 74" opacity=".75"/>
+              </g>
+              <path d="M61 54L80 21H119L60 127H20Z M130 21H170L114 127H71Z" fill="#fff" opacity=".21"/>
+              <path d="M19 128H252L300 21M19 127L79 21H300" stroke="#fdfcf9" stroke-width="1.45" fill="none"/>
+              <path d="M18 142H252L301 34M18 160H252L301 52" fill="none" stroke="#342d26" stroke-opacity=".35"/>
+            </g>
+            <g id="di-sound" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9H7L12 4V20L7 15H3Z M16 9Q19 12 16 15M19 5.7Q25 12 19 18.3"/>
+            </g>
+          </defs>
+        </svg>
+        <div class="di-field">
+          <button type="button" class="di-tile" aria-label="Ketuk jubin A">
+            <svg viewBox="0 0 320 219" class="di-image" aria-hidden="true">
+              <use href="#di-slab"/>
+              <ellipse class="di-ring" cx="162.5" cy="74" rx="65" ry="31"/>
+            </svg>
+            <span class="di-key"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#di-sound"/></svg>Ketuk A</span>
+          </button>
+          <button type="button" class="di-tile" aria-label="Ketuk jubin B">
+            <svg viewBox="0 0 320 219" class="di-image" aria-hidden="true">
+              <use href="#di-slab"/>
+              <g class="di-reveal">
+                <path d="M72 142H214L209 147L197 150L194 157H187L171 160H80L81 154L76 151Z" fill="url(#di-void)"/>
+                <path d="M74 143H211M87 158H171" fill="none" stroke="var(--accent)" stroke-width="2.6"/>
+                <g class="tile-sticker" transform="translate(162.5 74) matrix(1 0 -.215 .63 0 0) rotate(-4)">
+                  <g class="tile-label">
+                    <use href="#ai-sticker" x="-38" y="-38" width="76" height="76"/>
+                    <text x="0" y="16" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700" textLength="53" lengthAdjust="spacingAndGlyphs" fill="#151412">HOLLOW</text>
+                  </g>
+                </g>
+              </g>
+              <ellipse class="di-ring" cx="162.5" cy="74" rx="65" ry="31"/>
+            </svg>
+            <span class="di-key"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#di-sound"/></svg>Ketuk B</span>
+          </button>
+        </div>
+        <div class="di-credit">
+          <svg viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2 9V11M6 5V15M10 2V18M14 6V14M18 9V11"/></svg>
+          <span>Simulasi bunyi ketukan</span>
+        </div>
+      </div>
+      <a class="button primary" href="https://wa.me/60199085507?text=Hai%2C%20saya%20dari%20laman%20web%20AI%20Defect%20Inspector.%20Saya%20nak%20book%20slot%20inspection%3F" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa"/></svg>Tanya di WhatsApp</a>
+    </div>
+    <div class="shell instruments" id="ujian">
+      <div class="eyebrow"><i aria-hidden="true"></i>Ujian di tapak</div>
+      <h2>Apa yang mata <span class="hot">tak nampak?</span></h2>
+      <div class="tools">
+        <article>
+          <button class="tool-photo" type="button" aria-label="Besarkan foto kamera terma" aria-haspopup="dialog">
+            <img src="img/terma.webp" alt="Paparan kamera terma dengan perbezaan warna pada permukaan yang diimbas" width="960" height="1280" loading="lazy">
+            <span><svg aria-hidden="true"><use href="#zoom"/></svg></span>
+          </button>
+          <div class="tool-copy">
+          <h3>Imbasan terma <small lang="en">Thermal test</small></h3>
+          <p>Kami imbas dinding dan siling untuk mencari perbezaan suhu yang mungkin menandakan kelembapan.</p>
+          </div>
+        </article>
+        <article>
+          <button class="tool-photo" type="button" aria-label="Besarkan foto alat ujian pembumian" aria-haspopup="dialog">
+            <img src="img/bumi.webp" alt="Meter digital yang memaparkan bacaan rintangan pembumian di tapak" width="1200" height="1600" loading="lazy">
+            <span><svg aria-hidden="true"><use href="#zoom"/></svg></span>
+          </button>
+          <div class="tool-copy">
+          <h3>Ujian pembumian <small lang="en">Earthing test</small></h3>
+          <p>Kami ukur rintangan pembumian dan maklumkan jika bacaan perlu disemak oleh juruelektrik bertauliah.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section id="coverage" class="section" aria-labelledby="scope-title">
+    <div class="shell duo">
+      <figure class="house annotated" aria-label="Contoh masalah pada rumah. Pilih tanda untuk lihat kesannya.">
+        <img src="img/house.webp" width="1254" height="1254" loading="lazy" alt="Rumah dua tingkat dengan fasad konkrit, tingkap kaca dan pintu kayu">
+        <button class="pin wall" aria-controls="tip" aria-expanded="false" data-info="Retak halus di bucu tingkap mudah terlepas pandang. Kami tandakan tempatnya supaya pemaju boleh periksa puncanya."><span class="target"></span>
+          <span class="leader"></span><span class="callout"><svg class="crack-lens" viewBox="304 223 244 244" aria-hidden="true"><image href="img/report-crack.webp" width="1000" height="563"/></svg><span>Retak dinding</span></span>
+        </button>
+        <button class="pin window" data-entry="window-entry" aria-controls="tip" aria-expanded="false" data-info="Air hujan boleh masuk melalui celah bingkai dan merosakkan cat di sekeliling tingkap."><span class="target"></span><span class="leader"></span><span class="callout"><span>Celah tingkap</span></span></button>
+        <button class="pin door" aria-controls="tip" aria-expanded="false" data-info="Pintu yang senget boleh bergesel dengan lantai atau susah dikunci. Kami periksa engsel dan selaknya."><span class="target"></span><span class="leader"></span><span class="callout"><span>Pintu senget</span></span></button>
+        <div class="tip" id="tip" aria-live="polite" hidden><button type="button" class="close iconbtn" data-close aria-label="Tutup"><svg aria-hidden="true"><use href="#close"/></svg></button><h3></h3><p></p><button type="button" class="related" hidden aria-haspopup="dialog"><svg aria-hidden="true"><use href="#doc"/></svg> Lihat contoh dalam laporan</button></div>
+      </figure>
+      <div class="scope"><div class="eyebrow"><i aria-hidden="true"></i>Skop pemeriksaan</div><h2 id="scope-title">Apa yang kami periksa?</h2>
+        <p class="sub">Kami periksa ruang yang boleh dicapai, dari lantai hingga ke siling. <a class="source" href="#ujian">Lihat ujian terma dan pembumian</a></p>
+        <div class="folds">
+<details name="scope" open=""><summary>Lantai &amp; jubin</summary><p>Kami ketuk jubin untuk mencari bahagian yang berongga. Kami juga periksa sama ada jubin sumbing, longgar atau tidak rata.</p></details>
+<details name="scope"><summary>Dinding &amp; siling</summary><p>Kami periksa sudut dinding dan siling untuk mencari retak, tompokan cat, kesan lembap dan plaster yang tidak rata.</p></details>
+<details name="scope"><summary>Pintu &amp; tingkap</summary><p>Kami buka dan tutup pintu serta tingkap untuk menguji engsel, selak dan landasan. Jika ada yang tersangkut atau tidak rapat, kami catat dalam laporan.</p></details>
+<details name="scope"><summary>Paip &amp; saliran</summary><p>Jika bekalan air sudah disambung, kami buka paip dan uji pam tandas. Kami periksa sama ada sambungan bocor atau air bertakung di saliran.</p></details>
+<details name="scope"><summary>Suis &amp; kelengkapan</summary><p>Kami periksa sama ada suis, lampu dan penutup soket yang boleh dicapai rosak atau longgar.</p></details>
+</div>
+      </div>
+    </div>
+  </section>
+  <section class="section steps" id="process" aria-labelledby="steps-title">
+    <div class="shell"><div class="eyebrow"><i aria-hidden="true"></i>Cara kerja</div><h2 id="steps-title">Dari tapak ke laporan</h2>
+      <ol class="step-list">
+<li><span class="step-line" aria-hidden="true"></span><svg aria-hidden="true" viewbox="0 0 32 32"><rect height="22" rx="1.5" width="24" x="4" y="6"></rect><path d="M10 3v6m12-6v6M4 13h24M11.5 20l3 3 6-6"></path></svg><h3>Pilih tarikh pemeriksaan</h3><p>Beritahu kami jenis, lokasi dan saiz rumah. Kami semak kos dan cadangkan tarikh yang sesuai.</p></li>
+<li><span class="step-line" aria-hidden="true"></span><svg aria-hidden="true" viewbox="0 0 32 32"><path d="M3 13 15 3l12 10M6 14v13h9m9-13v2"></path><circle cx="21" cy="22" r="5.2"></circle><path d="m25 26 4.5 4"></path></svg><h3>Kami periksa rumah</h3><p>Kami tandakan lokasi kecacatan dengan pelekat AI Property dan ambil gambar untuk laporan anda.</p></li>
+<li><span class="step-line" aria-hidden="true"></span><svg aria-hidden="true" viewbox="0 0 32 32"><path d="M7 3h13l6 6v20H7ZM19 3v7h7M12 14h9m-9 5h8m-8 5h5"></path></svg><h3>Laporkan kepada pemaju</h3><p>Hantar laporan bergambar bersama aduan bertulis kepada pemaju <strong>sebelum DLP tamat.</strong></p></li>
+</ol>
+    </div>
+  </section>
+  <section class="section shell faq" id="faq" aria-labelledby="faq-title">
+    <div class="answers">
+      <h2 id="faq-title" class="eyebrow"><i aria-hidden="true"></i>Soalan lazim</h2>
+      <div class="folds">
+        <details open><summary>Bila patut saya buat pemeriksaan?</summary><p>Sebaik sahaja anda terima kunci, sebelum ubah suai. Ketika rumah masih kosong, lebih mudah untuk kami periksa setiap ruang dan kemasan asal.</p></details>
+        <details><summary>Berapa kos pemeriksaan?</summary><p>Kos bergantung pada jenis rumah, keluasan lantai dan lokasi. Kongsi butiran ini melalui WhatsApp untuk semak kos sebelum menempah.</p></details>
+        <details><summary>Apa yang perlu saya sediakan?</summary><p>Pastikan kami boleh masuk ke rumah. Untuk kondo, dapatkan kebenaran pihak pengurusan dahulu. Jika boleh, sambungkan bekalan air dan elektrik. Bawa pelan lantai dan perjanjian jual beli jika ada.</p></details>
+        <details><summary>Apa itu DLP dan bila ia tamat?</summary><p>Tempoh Liabiliti Kecacatan (DLP) ialah tempoh untuk melaporkan kecacatan yang dilindungi kepada pemaju. Semak tarikh dan syarat dalam perjanjian jual beli anda. Buat aduan secara bertulis dan simpan bukti penerimaan. <a class="source" href="https://teduh.kpkt.gov.my/soalan-lazim" target="_blank" rel="noopener">Rujuk panduan KPKT</a></p></details>
+        <details><summary>Adakah anda periksa kondo dan rumah bertanah?</summary><p>Ya. Kami berpangkalan di Kelantan dan memeriksa apartmen, kondominium, rumah teres, rumah berkembar dan banglo. Berikan bandar atau poskod anda untuk semakan kawasan liputan.</p></details>
+        <details>
+          <summary>Bolehkah anda periksa kecacatan tersembunyi?</summary>
+          <p>Pemeriksaan meliputi kawasan yang boleh dilihat dan diakses. Kami menjalankan <strong>ujian tanpa musnah</strong> (<em lang="en" style="white-space:nowrap">non-destructive testing</em>). Ini bermaksud kami mencari tanda-tanda kecacatan tersembunyi tanpa memecahkan dinding, menanggalkan jubin atau merosakkan kemasan&nbsp;asal.</p>
+          <p>Jika sesuatu perlu diperiksa oleh pakar, kami nyatakan dalam laporan.</p>
+        </details>
+        <details><summary>Adakah anda juga membaiki kerosakan?</summary><p>Tidak. Kami periksa rumah dan sediakan laporan bergambar. Anda boleh gunakan laporan itu untuk meminta pemaju atau kontraktor anda membaiki kerosakan.</p></details>
+      </div>
+    </div>
+    <div class="booking">
+      <svg class="plan" aria-hidden="true" viewBox="0 0 400 380" preserveAspectRatio="xMaxYMin slice">
+        <g stroke="#763e00" fill="none">
+          <path stroke-width="6" d="M28 0v98h163V0M94 98v128h94m53 0h142V43H191m95 0v57h97M94 226v120h145m55 0h89V224m-96 2v120M28 98v249h65"/>
+          <path d="M186 226v-55a55 55 0 0 1 55 55M238 346v-56a56 56 0 0 1 56 56M10 16h385M11 1v368M383 362H28M11 346h17m355 0v26M28 346v26M101 168h68v-63h-68zM101 114h68M108 118h24v10h-24zM138 118h24v10h-24zM300 44v51h76V44M182 43H17M293 238h83v97h-83zM300 244h70v85h-70z"/>
+        </g>
+      </svg>
+      <svg class="keys" viewBox="0 0 208 150" aria-hidden="true">
+        <defs>
+          <linearGradient id="steel" x2=".95" y2=".3"><stop stop-color="#aeaba4"/><stop offset=".49" stop-color="#fff"/><stop offset="1" stop-color="#aca9a2"/></linearGradient>
+          <path id="blade" fill-rule="evenodd" d="M-9 37a24 24 0 1 1 18 0v11H6v12l-5 6 6 6v12l-7 6 7 7-1 10-7 9-7-9V48h-3zM0 2a5 5 0 1 0 .01 0"/>
+        </defs>
+        <g stroke="#302e27" stroke-width="2.3" stroke-linejoin="round">
+          <g transform="translate(119 34) rotate(58)"><use href="#blade" fill="url(#steel)"/><path d="M-3 52v55M-9 43H9" stroke-width="1.4"/></g>
+          <g transform="translate(124 35) rotate(19)"><use href="#blade" fill="url(#steel)"/><path d="M-3 52v55M-9 43H9" stroke-width="1.4"/></g>
+          <g transform="translate(134 37) rotate(-25)">
+            <rect x="-28" y="-6" width="56" height="86" rx="12" fill="#22231e"/>
+            <circle cy="5" r="4.4" fill="#ffac10"/>
+            <circle cy="44" r="23" fill="white"/>
+            <image href="img/ai-property.png" x="-23" y="21" width="46" height="46"/>
+          </g>
+          <path d="M120 38c-20-10-8-38 11-31s16 32 5 35" fill="none" stroke-width="6" stroke-linecap="round"/>
+          <path d="M120 38c-20-10-8-38 11-31s16 32 5 35" fill="none" stroke="url(#steel)" stroke-width="3"/>
+        </g>
+      </svg>
+      <h2>Jangan tunggu<br>waranti tamat.</h2>
+      <p>Tempah pemeriksaan awal supaya anda sempat melaporkan kecacatan kepada pemaju. <strong>Pilih tarikh anda sementara slot masih ada.</strong></p>
+      <a class="button black" href="https://wa.me/60199085507?text=Hai%2C%20saya%20dari%20laman%20web%20AI%20Defect%20Inspector.%20Saya%20nak%20book%20slot%20inspection%3F" target="_blank" rel="noopener noreferrer" aria-label="Tempah slot sekarang melalui WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg>Tempah slot sekarang</a>
+    </div>
+  </section>
+</main>
+<footer><div class="shell"><a href="#top" aria-label="Defect Inspector oleh AI Property, laman utama" class="brand"><span class="brand-art" aria-hidden="true"><img class="logo-plain" src="img/ai-wordmark.png" alt="" width="2073" height="2182"><img class="logo-round" src="img/ai-property.png" alt="" width="500" height="500"></span><span class="brand-name">Defect Inspector</span></a><a href="#report">Contoh laporan</a><a href="#jubin">Uji jubin</a><a href="#coverage">Skop pemeriksaan</a><span>© 2026 AI Property</span></div></footer>
+<dialog id="equipment" aria-labelledby="equipment-name">
+  <div>
+    <div class="gallery-head"><strong id="equipment-name"></strong><button type="button" class="close iconbtn" aria-label="Tutup foto"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+    <img alt="">
+  </div>
+</dialog>
+<dialog id="detail" aria-labelledby="detail-title">
+  <div class="detail-inner">
+    <div class="gallery-head"><strong>Contoh laporan</strong><span id="count"></span><button type="button" class="close iconbtn" data-close aria-label="Tutup"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+    <div class="content" aria-live="polite">
+      <div class="photo"><img alt="" id="full-photo"></div>
+      <div class="summary">
+        <span class="place"></span><h2 id="detail-title"></h2>
+        <p class="observation"></p><h3>Cadangan kepada pemaju</h3><p class="recommendation"></p>
+      </div>
+    </div>
+    <div class="gallery-controls"><button type="button" id="prev"><svg aria-hidden="true"><use href="#previous"/></svg>Sebelum</button><button type="button" id="nextItem">Seterusnya<svg aria-hidden="true"><use href="#next"/></svg></button></div>
+  </div>
+</dialog>
+<script src="app.js?v=206b2e4b5a"></script>
+</body>
+</html>
